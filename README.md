@@ -29,47 +29,44 @@ GPG available via select public keyservers: `EC68 CB3A 2653 02B7`
 &nbsp;[![Telegram](https://img.shields.io/badge/Telegram-24A1DE?style=for-the-badge&logo=telegram&logoColor=white)][Telegram]
 &nbsp;[![Keybase](https://img.shields.io/badge/Keybase-ff7300?style=for-the-badge&logo=keybase&logoColor=white)][Keybase]
 
+<!--
 ___
-
 <h3>
 Other open source involvement
-<!--
 <a href="">
 <img align="right" src="" />
 </a>
 <a href="">
 <img align="right" src="" />
 </a>
--->
 </h3>
-
-<!--[![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)][GitLab]-->
+-->
+<!--[![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)][GitLab]
 [![Salsa](https://img.shields.io/badge/Debian%20Salsa-D70A53.svg?style=for-the-badge&logo=debian&logoColor=white)][Debian Salsa]
-&nbsp;[![Fedora Package Sources](https://img.shields.io/badge/Fedora%20Packages-3c6eb4.svg?style=for-the-badge&logo=fedora&logoColor=white)][Fedora Pagure]
+&nbsp;[![Fedora Package Sources](https://img.shields.io/badge/Fedora%20Packages-3c6eb4.svg?style=for-the-badge&logo=fedora&logoColor=white)][Fedora Pagure]-->
 <!--&nbsp;[![Pagure](https://img.shields.io/badge/Pagure-7968b6.svg?style=for-the-badge&logo=redhat&logoColor=white)][Pagure]-->
-
+<!--
 ### Some popular projects packaged...
 
 - [__Sherlock__][sherlock-github] package maintained for [__Fedora__][sherlock-fedora], [__DockerHub__][sherlock-dockerhub], and [__PyPI__][sherlock-pypi]
 - [__RustScan__][rustscan-github] package in the works for Fedora
 - [__pwntools__][pwntools-github] package maintained for [__Fedora__][pwntools-fedora]
 - [__spaCy__][spacy-github] package in the works for Fedora ([~30 dependencies to go](https://raw.githubusercontent.com/ppfeister/pkg/master/sylva_tree.md))
-
+-->
 <!--
 ___
 
 <p align="left">
     <img src="https://github-profile-trophy.vercel.app/?username=ppfeister&no-frame=true&no-bg=true&theme=nord&margin-w=20&rank=SECRET,SSS,SS,S,AAA,AA,A" alt="Trophies GitHub" />
 </p>
--->
-___
 
+___
 <h3>
 Allow more time to be spent on open source
 </h3>
 
 [![Github-sponsors](https://img.shields.io/badge/sponsor-30363D?style=for-the-badge&logo=GitHub-Sponsors&logoColor=#EA4AAA)][GitHub Sponsors]
-
+-->
 
 <!-- Outbound -->
 
